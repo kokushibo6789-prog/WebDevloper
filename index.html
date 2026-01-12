@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aarav | Web Developer</title>
+  <style>
+    /* Reset & Base Styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f2f2f5;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem 1rem;
+      animation: bgFadeIn 2s ease forwards;
+    }
+    @keyframes bgFadeIn {
+      from {background-color: #e7e7e7;}
+      to {background-color: #f2f2f5;}
+    }
+
+    .container {
+      background: #ffffff;
+      max-width: 720px;
+      width: 100%;
+      border-radius: 16px;
+      padding: 40px 50px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+      animation: slideFadeIn 1s ease forwards;
+      border: 1px solid #d1d1d6;
+    }
+    @keyframes slideFadeIn {
+      from {
+        transform: translateY(20px);
+        opacity: 0;
+      } 
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #2c3e50;
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+    header p {
+      font-size: 1.15rem;
+      color: #6c757d;
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #2c3e50;
+      border-bottom: 3px solid #009efd;
+      padding-bottom: 6px;
+      letter-spacing: 0.06em;
+      margin-bottom: 18px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul li {
+      position: relative;
+      padding-left: 30px;
+      color: #444;
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      line-height: 1.35;
+      font-weight: 500;
+      background: #e9f0ff;
+      border-radius: 8px;
+      padding: 12px 18px 12px 28px;
+      box-shadow: 0 4px 10px rgba(0, 159, 253, 0.15);
+      transition: background-color 0.3s ease;
+    }
+    ul li:hover {
+      background: #c2ddff;
+    }
+    ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #009efd;
+      font-weight: 700;
+    }
+    /* 'Cons' list marks with cross */
+    .cons ul li::before {
+      content: "✘";
+      color: #e74c3c;
+    }
+    .cons ul li:hover {
+      background: #fce4e4;
+    }
+
+    .fees p {
+      font-size: 1.1rem;
+      background: #e3f2fd;
+      padding: 15px 20px;
+      border-radius: 10px;
+      max-width: 480px;
+      color: #0d47a1;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(13, 71, 161, 0.2);
+      line-height: 1.4;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+    }
+    .contact-list a {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #009efd;
+      background: #eff9ff;
+      padding: 14px 25px;
+      border-radius: 50px;
+      box-shadow: 0 8px 20px rgba(0, 159, 253, 0.22);
+      transition: all 0.35s ease;
+      font-size: 1rem;
+    }
+    .contact-list a:hover, .contact-list a:focus {
+      background: #009efd;
+      color: #fff;
+      box-shadow: 0 12px 28px rgba(0, 159, 253, 0.5);
+      transform: scale(1.05);
+      outline: none;
+    }
+    .contact-list svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 620px) {
+      .container {
+        padding: 35px 25px;
+      }
+      header h1 {
+        font-size: 2.4rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+      .contact-list a {
+        font-size: 0.95rem;
+        padding: 12px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main" aria-label="Introduction and contact information of Aarav, Web Developer">
+    <header>
+      <h1>Aarav - Web Developer</h1>
+      <p>Age: 15 | Passionate about crafting clean, modern, and functional websites</p>
+    </header>
+
+    <section aria-labelledby="pros-heading" class="pros">
+      <h2 id="pros-heading">Pros of Choosing Me</h2>
+      <ul>
+        <li>Fresh and innovative approach to web design</li>
+        <li>Up-to-date with the latest web development trends</li>
+        <li>Highly motivated and detail-oriented</li>
+        <li>Affordable pricing tailored to your project needs</li>
+        <li>Responsive communication and timely delivery</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="cons-heading" class="cons">
+      <h2 id="cons-heading">Cons of Choosing Me</h2>
+      <ul>
+        <li>Limited professional experience due to age</li>
+        <li>Still expanding my portfolio</li>
+        <li>May require extra guidance on complex projects</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="fees-heading" class="fees">
+      <h2 id="fees-heading">Fees Structure</h2>
+      <p>Fees range from ₹3,000 to ₹4,000 depending on the time and effort required for the project.</p>
+    </section>
+
+    <section aria-labelledby="contact-heading" class="contact-info">
+      <h2 id="contact-heading">Contact Me</h2>
+      <nav class="contact-list" aria-label="Contact methods for Aarav">
+        <a href="https://wa.me/917818816158" target="_blank" rel="noopener" aria-label="Contact Aarav on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.52 3.48c-2.89-2.89-7.58-2.89-10.47 0-2.98 2.97-3.25 7.58-.88 10.74l-1.79 5.52 5.72-1.78c3.18 2.38 7.8 2.11 10.73-.87 2.89-2.89 2.89-7.58 0-10.47zm-7.74 13.05a5.55 5.55 0 0 1-2.92-3.17l.27-.09c.14.2.3.39.5.55.19.16.42.29.67.38a1.5 1.5 0 0 0 1.49-.34c.18-.19.31-.42.37-.67.06-.24.05-.49-.04-.72l-.13-.34a.7.7 0 0 0-.26-.3c-.24-.18-.5-.32-.77-.42l-.32-.11-.18-.07-.06-.1c.01-.07.05-.34.12-.79a2.11 2.11 0 0 1 .12-.45c.05-.12.1-.23.16-.34a.65.65 0 0 1 .54-.3.88.88 0 0 1 .4.11c.19.1.35.25.46.43a.22.22 0 0 0 .28.11c.24-.05.47-.15.67-.3a1.37 1.37 0 0 0 .45-.67.46.46 0 0 0 0-.26c-.06-.1-.36-.88-.43-1.01-.13-.22-.26-.43-.42-.61a2.6 2.6 0 0 0-1.7-.88 3.44 3.44 0 0 0-1.94.38 2.27 2.27 0 0 0-.88 1.07c-.27.75-.37 1.36-.04 2.17.94 2.44 3 4.1 5.5 4.19.1.01.18-.05.22-.14.17-.4.46-.9.6-1.12.08-.12.02-.23-.06-.3a8.26 8.26 0 0 1-1.09-1.49z"/></svg>
+          WhatsApp: 7818816158
+        </a>
+        <a href="mailto:kokushibo6789@gmail.com" aria-label="Send email to Aarav">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 2v.01L12 13 4 6.01V6h16zM4 18v-8l7.01 6 7.01-6v8H4z"/></svg>
+          Email: kokushibo6789@gmail.com
+        </a>
+        <a href="https://www.instagram.com/_greenlychezz?igsh=bXhnYjA0bzNsMm44" target="_blank" rel="noopener" aria-label="Visit Aarav's Instagram profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4.3a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4zm5.4-.9a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM12 8a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+          Instagram: @_greenlychezz
+        </a>
+      </nav>
+    </section>
+  </div>
+</body>
+</html>
